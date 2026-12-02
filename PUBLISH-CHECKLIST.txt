@@ -1,0 +1,12 @@
+PRE-PUBLISH CHECKLIST — BOUHOUCHI HELMI
+
+[ ] Replace YOUR_EMAIL@example.com with your real public email
+[ ] Replace YOUR-LINKEDIN with your real LinkedIn profile slug
+[ ] Verify all dates and descriptions in Achievements
+[ ] Check there are no confidential target names or private evidence
+[ ] Test English / French / Arabic language switch
+[ ] Test mobile layout and navigation
+[ ] Create a PUBLIC repository named YOUR-USERNAME.github.io
+[ ] Upload the extracted project CONTENTS (not the ZIP file)
+[ ] Set Settings > Pages > Deploy from a branch > main > / (root)
+[ ] Open https://YOUR-USERNAME.github.io
